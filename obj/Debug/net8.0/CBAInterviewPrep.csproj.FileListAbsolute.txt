@@ -1,0 +1,14 @@
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\bin\Debug\net8.0\CBAInterviewPrep.exe
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\bin\Debug\net8.0\CBAInterviewPrep.deps.json
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\bin\Debug\net8.0\CBAInterviewPrep.runtimeconfig.json
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\bin\Debug\net8.0\CBAInterviewPrep.dll
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\bin\Debug\net8.0\CBAInterviewPrep.pdb
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.AssemblyInfoInputs.cache
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.AssemblyInfo.cs
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.csproj.CoreCompileInputs.cache
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.dll
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\refint\CBAInterviewPrep.dll
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.pdb
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\CBAInterviewPrep.genruntimeconfig.cache
+C:\Users\duska\Desktop\CBAInterviewPrep\CBAInterviewPrep\obj\Debug\net8.0\ref\CBAInterviewPrep.dll
